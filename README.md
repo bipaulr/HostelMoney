@@ -1,8 +1,8 @@
-# Payn - Group Expense Tracking App 💰
+# Payn - Group Expense Tracking App 
 
 A full-stack expense tracking and debt management application built with Flutter (frontend) and Node.js/Express (backend). Perfect for managing shared expenses in hostels, apartments, friend groups, or any shared living situations.
 
-## 🌟 Features
+## Features
 
 ### Core Functionality
 - **Ledger-Based Expense Tracking**: All expenses are organized in ledgers (groups)
@@ -28,7 +28,7 @@ A full-stack expense tracking and debt management application built with Flutter
 - **CSV Export**: Download transaction history for record-keeping
 - **Material Design 3**: Modern, beautiful UI with smooth animations
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 HostelMoney/
@@ -54,7 +54,7 @@ HostelMoney/
     └── TESTING_DEBTS.md
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -185,7 +185,7 @@ static const String baseUrl = 'http://localhost:8080';
 flutter run
 ```
 
-## 📱 Usage Guide
+## Usage Guide
 
 ### Recording an Expense
 
@@ -223,7 +223,7 @@ flutter run
 4. **View History**: Ledger Details → Transaction History tab
 5. **Export Data**: Transaction History → Export to CSV
 
-## 🔍 Key Concepts
+## Key Concepts
 
 ### Transaction Types
 
@@ -285,7 +285,7 @@ Recipient approves → Approved='A' → Debts update
 - `POST /friends/add` - Send friend request
 - `POST /friends/respond` - Accept/reject request
 
-## 📊 Database Schema
+## Database Schema
 
 ### Key Tables
 
@@ -303,7 +303,7 @@ Recipient approves → Approved='A' → Debts update
 - Junction table linking users to ledgers
 - Stores role (admin/member) and join date
 
-## 🎨 UI Screenshots
+## UI Screenshots
 
 ### Main Screens
 - **Dashboard**: Overview of all ledgers and debts
@@ -312,7 +312,7 @@ Recipient approves → Approved='A' → Debts update
 - **Approvals**: Pending transactions requiring approval
 - **Friends**: Manage friend connections
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please follow these steps:
 
@@ -331,7 +331,7 @@ Detailed documentation available in the project:
 - **FIX_DEBT_CALCULATION.md**: Technical details of debt calculation
 - **TESTING_DEBTS.md**: Testing guide and troubleshooting
 
-## 🐛 Known Issues & Solutions
+## Known Issues & Solutions
 
 ### Debts not showing?
 - Ensure transactions are approved (`Approved = 'A'`)
@@ -342,7 +342,7 @@ Detailed documentation available in the project:
 - Ensure amounts sum to total (within $0.01 tolerance)
 - Check description format: `[Custom split: Name $amount, ...]`
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - [ ] Optimal debt resolution algorithm
 - [ ] Push notifications for approvals
@@ -352,26 +352,7 @@ Detailed documentation available in the project:
 - [ ] Budget tracking per ledger
 - [ ] Mobile app deployment (iOS & Android)
 
-## 📄 License
 
-This project is open source and available under the MIT License.
-
-## 👥 Authors
-
-- **Silversocks** - Initial work
-
-## 🙏 Acknowledgments
-
-- Built with Flutter and Express.js
-- Material Design 3 UI components
-- MySQL for reliable data storage
-
-## 📞 Support
-
-For issues, questions, or suggestions:
-- Open an issue on GitHub
-- Check documentation files
-- Review server logs for debugging
 
 ---
 
