@@ -1,0 +1,42 @@
+# Node.js (Backend)
+payn/node_modules/
+payn/package-lock.json
+payn/.env
+payn/npm-debug.log*
+payn/yarn-debug.log*
+payn/yarn-error.log*
+
+# Flutter/Dart (Frontend)
+payn_frontend/.dart_tool/
+payn_frontend/.flutter-plugins
+payn_frontend/.flutter-plugins-dependencies
+payn_frontend/.packages
+payn_frontend/build/
+payn_frontend/.pub-cache/
+payn_frontend/.pub/
+payn_frontend/pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Database
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
