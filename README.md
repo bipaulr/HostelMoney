@@ -229,8 +229,8 @@ flutter run
 
 | From | To | Type | Meaning | Auto-Approved? |
 |------|-----|------|---------|----------------|
-| You | You | Expense Record | You paid for the group | ✅ Yes |
-| You | Other | Debt Settlement | You're paying someone back | ❌ No (needs approval) |
+| You | You | Expense Record | You paid for the group |  Yes |
+| You | Other | Debt Settlement | You're paying someone back |  No (needs approval) |
 
 ### Debt Calculation
 
